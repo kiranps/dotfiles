@@ -33,6 +33,8 @@
     loupe # Image viewer
     godot # Game engine with editor
     popsicle # USB stick ISO image burner
+    scrcpy
+    obsidian
 
     # =======================
     # Shell & Terminal
@@ -44,6 +46,7 @@
     ripgrep # Fast text search (rg)
     tldr # Simplified man pages
     wl-clipboard # Clipboard utilities for Wayland
+    nushell
 
     # =======================
     # CLI Utilities
@@ -53,6 +56,7 @@
     htop # Interactive process viewer
     btop # Resource monitor (modern htop)
     perf
+    ps_mem
     samply
     atop
     sysstat
@@ -71,6 +75,8 @@
     inotify-tools # Filesystem event monitoring
     steam-run
     distrobox
+    evtest
+    bump-my-version
 
     # =======================
     # Network & Web
@@ -93,6 +99,9 @@
     nmap
     iperf3
     iw
+    wakeonlan
+    sniffnet
+    netdata
 
     # =======================
     # Multimedia & Image
@@ -177,8 +186,8 @@
     # =======================
     # File Serving (WebDAV)
     # =======================
-    webdav # Lightweight WebDAV server
-    dufs # Simple file server with WebDAV
+    #webdav # Lightweight WebDAV server
+    #dufs # Simple file server with WebDAV
 
     # =======================
     # Cloud & DevOps
