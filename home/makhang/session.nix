@@ -8,6 +8,7 @@
     PNPM_HOME = "$HOME/.local/share/pnpm";
     NODE_OPTIONS = "--max-old-space-size=512";
     PKG_CONFIG_PATH = "${pkgs.libheif.dev}/lib/pkgconfig:${config.home.profileDirectory}/lib/pkgconfig";
+    ADB_MDNS_OPENSCREEN = "1";
 
     PATH =
       "$PATH:"
