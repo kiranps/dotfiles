@@ -22,6 +22,17 @@
     jack.enable = true;
   };
 
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+    publish = {
+      enable = true;
+      addresses = true;
+      workstation = true;
+    };
+  };
+
   services.udev.extraRules = ''
     KERNEL=="i2c-[0-9]*", GROUP="i2c", MODE="0660"
   '';
@@ -36,10 +47,10 @@
     freeSwapThreshold = 5;
   };
 
-  services.jellyfin = {
-    enable = true;
-    openFirewall = true;
-  };
+  #services.jellyfin = {
+  #enable = true;
+  #openFirewall = true;
+  #};
 
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
