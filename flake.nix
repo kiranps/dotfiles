@@ -37,7 +37,10 @@
         specialArgs = {
           inherit pkgs-stable;
         };
-        modules = [./nixos/thinkpad_e480];
+        modules = [
+          ./nixos/thinkpad_e480
+          nixdeck.nixosModules.default
+        ];
       };
 
       ideapad_gaming = nixpkgs.lib.nixosSystem rec {
