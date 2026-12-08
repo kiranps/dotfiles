@@ -8,6 +8,8 @@
     unikraft-cli.inputs.nixpkgs.follows = "nixpkgs";
     gogcli.url = "path:./pkgs/gogcli";
     gogcli.inputs.nixpkgs.follows = "nixpkgs";
+    nixdeck.url = "github:kiranps/nixdeck";
+    nixdeck.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = {
@@ -16,6 +18,7 @@
     home-manager,
     unikraft-cli,
     gogcli,
+    nixdeck,
     ...
   } @ inputs: let
     system = "x86_64-linux";
@@ -42,7 +45,10 @@
         specialArgs = {
           inherit pkgs-stable;
         };
-        modules = [./nixos/ideapad_gaming];
+        modules = [
+          ./nixos/ideapad_gaming
+          nixdeck.nixosModules.default
+        ];
       };
     };
 
@@ -66,7 +72,9 @@
             gogcli = gogcli.packages.${system}.default;
           };
         };
-        modules = [./home/makhang];
+        modules = [
+          ./home/makhang
+        ];
       };
     };
   };

@@ -8,14 +8,9 @@ Personal dotfiles managed with **Nix flakes**. No traditional build system, test
 
 ```
 ~/.dotfiles/
-├── flake.nix           # All flake outputs (NixOS, home-manager, nix-darwin)
+├── flake.nix           # NixOS and standalone home-manager outputs
 ├── flake.lock          # Pinned inputs
 ├── .luarc.json         # Lua LSP workspace config (for neovim nix files)
-├── darwin/             # nix-darwin config for macbook_pro_m1 (aarch64-darwin)
-│   ├── homebrew.nix    # Homebrew packages via nix-darwin
-│   ├── sketchybar/     # Sketchybar status bar config
-│   ├── skhd.nix        # Hotkey daemon
-│   └── yabai.nix       # Tiling window manager
 ├── home/
 │   ├── common/         # Shared home-manager modules
 │   │   ├── neovim/     # Neovim config split into: options, keymaps, ui, lsp, ai,
@@ -40,7 +35,6 @@ Personal dotfiles managed with **Nix flakes**. No traditional build system, test
 |---|---|
 | `nixosConfigurations.thinkpad_e480` | NixOS, x86_64-linux |
 | `nixosConfigurations.ideapad_gaming` | NixOS, x86_64-linux |
-| `darwinConfigurations.macbook_pro_m1` | nix-darwin, aarch64-darwin |
 | `homeConfigurations.kiran` | home-manager standalone, x86_64-linux |
 | `homeConfigurations.makhang` | home-manager standalone, x86_64-linux |
 
@@ -65,11 +59,6 @@ home-manager switch --flake .#makhang
 nix-env --delete-generations old --profile ~/.local/state/nix/profiles/home-manager
 nix profile wipe-history
 nix-collect-garbage -d
-```
-
-**nix-darwin (macOS):**
-```sh
-darwin-rebuild switch --flake .#macbook_pro_m1
 ```
 
 ## Build / Validate Without Activating
@@ -107,7 +96,7 @@ nix flake lock --update-input home-manager
 ## Toolchain / Key Conventions
 
 - **nixpkgs track:** `nixos-unstable` for most packages. `nixpkgs-stable` (25.05) is available as `pkgs-stable` and used for the kernel on thinkpad (`linuxPackages_latest`).
-- **home-manager and nix-darwin** both `follows = "nixpkgs"` (unstable).
+- **home-manager** follows `nixpkgs` (unstable).
 - **Nix experimental features required:** `nix-command` and `flakes` must be enabled (`nix.settings.experimental-features`).
 - **Shell:** zsh + oh-my-zsh + starship prompt. `jk` mapped to vi-cmd-mode. Aliases: `v`=nvim, `q`=exit, `lsl`=eza long.
 - **SSH via GPG agent:** `SSH_AUTH_SOCK` is set to the gpg-agent socket in zsh init. GPG key `D427467DD7929EF0A44CC93653080CE17F7DEA45`.
@@ -115,6 +104,5 @@ nix flake lock --update-input home-manager
 - **direnv + nix-direnv** enabled globally for per-project nix shells.
 - **`allowUnfree = true`** in both nixpkgs instances.
 - **Neovim** config lives entirely in `home/common/neovim/*.nix`. `.luarc.json` at repo root points lua-language-server at nix store paths — these paths will be stale after a neovim package rebuild and must be regenerated.
-- **macOS:** Homebrew packages managed declaratively via nix-darwin. Window manager stack: yabai + skhd + sketchybar.
 - **Linux desktop:** Wayland/sway, launched via `tuigreet --cmd sway` (greetd).
 - **Virtualization** (thinkpad): podman (with docker compat alias), libvirtd, KVM.

@@ -55,4 +55,23 @@
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
   programs.dconf.enable = true;
+  services.nixdeck = {
+    enable = true;
+    package =
+      pkgs.runCommand "nixdeck-dev" {
+        src = builtins.path {
+          path = /home/makhang/code/projects/nixdeck/linux/target/release/nixdeck;
+          name = "nixdeck-dev-binary";
+        };
+      } ''
+        mkdir -p "$out/bin"
+        install -m755 "$src" "$out/bin/nixdeck"
+      '';
+    openFirewall = true;
+    commands = {
+      show_date = "date";
+      list_home = "ls -la ~";
+      suspend = "systemctl suspend";
+    };
+  };
 }

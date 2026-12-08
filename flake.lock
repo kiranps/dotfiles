@@ -37,6 +37,26 @@
         "type": "github"
       }
     },
+    "nixdeck": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796717723,
+        "narHash": "sha256-6yXvpbMCZGqpQ4KpdK0ruAMxczU1BvHey0OexPspQew=",
+        "owner": "kiranps",
+        "repo": "nixdeck",
+        "rev": "3ba79d459a19a0a6ba899c6efd8964b918075c7a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kiranps",
+        "repo": "nixdeck",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1789006805,
@@ -73,6 +93,7 @@
       "inputs": {
         "gogcli": "gogcli",
         "home-manager": "home-manager",
+        "nixdeck": "nixdeck",
         "nixpkgs": "nixpkgs",
         "nixpkgs-stable": "nixpkgs-stable",
         "unikraft-cli": "unikraft-cli"

@@ -29,12 +29,9 @@
     #libreoffice # Office suite
     transmission_4-gtk # BitTorrent client
     nautilus # GNOME file manager
-    kdePackages.dolphin # KDE file manager
     loupe # Image viewer
-    godot # Game engine with editor
-    popsicle # USB stick ISO image burner
     scrcpy
-    obsidian
+    digikam
 
     # =======================
     # Shell & Terminal
@@ -152,7 +149,7 @@
     lld # LLVM linker
     pkg-config # Library discovery for builds
     #zig # Programming language and toolchain
-    bun # Fast JavaScript runtime and toolkit
+    #bun # Fast JavaScript runtime and toolkit
     biome # Fast JS/TS formatter and linter
     llama-cpp # Local LLM inference (C/C++)
     #nodejs # JavaScript runtime

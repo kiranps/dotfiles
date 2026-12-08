@@ -12,7 +12,7 @@
   chromium = "${pkgs.playwright-driver.browsers}/chromium-${chromium-rev}/chrome-linux64/chrome";
 in {
   home.packages = with pkgs; [
-    bun
+    #bun
     playwright-driver.browsers
     nspr
   ];
