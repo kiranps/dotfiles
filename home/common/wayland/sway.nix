@@ -13,6 +13,10 @@ in {
     config = rec {
       modifier = "${mod4}";
       terminal = "alacritty";
+      # Finish initializing the daemon unlocked by PAM before it times out.
+      startup = [
+        {command = "${gnome-keyring}/bin/gnome-keyring-daemon --start --components=secrets";}
+      ];
       keybindings = mkOptionDefault {
         "${mod4}+space" = "exec ${wofi}/bin/wofi --show drun";
         "${mod4}+f" = "exec firefox";

@@ -50,7 +50,7 @@
     settings = {
       default_session = {
         command = "${pkgs.tuigreet}/bin/tuigreet --remember --cmd sway";
-        user = "kiran"; # greetd runs greeters as this user
+        user = "greeter"; # Keep the greeter separate from the desktop session.
       };
     };
   };

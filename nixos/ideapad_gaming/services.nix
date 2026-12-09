@@ -4,7 +4,7 @@
     settings = {
       default_session = {
         command = "${pkgs.tuigreet}/bin/tuigreet --remember --cmd sway";
-        user = "makhang";
+        user = "greeter";
       };
     };
   };
@@ -72,6 +72,7 @@
       show_date = "date";
       list_home = "ls -la ~";
       suspend = "systemctl suspend";
+      shutdown = "shutdown -h now";
     };
   };
 }
