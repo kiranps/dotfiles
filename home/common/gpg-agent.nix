@@ -1,4 +1,10 @@
 {pkgs, ...}: {
+  # Save passphrases in the keyring that greetd's PAM login unlocks.
+  xdg.dataFile."keyrings/default" = {
+    text = "login";
+    force = true; # Replace the existing default-alias file, not the keyrings.
+  };
+
   programs.gpg.enable = true;
   services.gpg-agent = {
     enable = true;
