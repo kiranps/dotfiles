@@ -10,7 +10,7 @@
   boot.loader.efi.efiSysMountPoint = "/boot/efi";
   boot.kernelPackages = pkgs.linuxPackages_6_12;
 
-  boot.loader.timeout = 10;
+  boot.loader.timeout = 3;
   boot.kernelParams = [
     "quiet"
     "splash"
