@@ -55,6 +55,7 @@
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
   programs.dconf.enable = true;
+  systemd.services.nixdeck.serviceConfig.SupplementaryGroups = ["i2c"];
   services.nixdeck = {
     enable = true;
     #package =
@@ -67,12 +68,14 @@
     #mkdir -p "$out/bin"
     #install -m755 "$src" "$out/bin/nixdeck"
     #'';
+    desktopControls.user = "makhang";
     openFirewall = true;
     commands = {
       show_date = "date";
       list_home = "ls -la ~";
       suspend = "systemctl suspend";
       shutdown = "shutdown -h now";
+      display_toggle = "${pkgs.sway-unwrapped}/bin/swaymsg -s \"\${SWAYSOCK:?Sway session socket is unavailable}\" 'output HDMI-A-1 power toggle'";
     };
   };
 }

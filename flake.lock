@@ -44,11 +44,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796746044,
-        "narHash": "sha256-CP7uxrkWBsYNWtI2nnveKHenIllLNr50GwwrYoPZvkI=",
+        "lastModified": 1796905099,
+        "narHash": "sha256-OEBq0RrI9LDgYzlo7QWfsVAxXe2FnYOV09K57dWGqbo=",
         "owner": "kiranps",
         "repo": "nixdeck",
-        "rev": "4f1ceaa45304e4781580c6d78f7643bce7d00469",
+        "rev": "9f68aa72037cb5a68bdd8be9041ebb648f80ecd1",
         "type": "github"
       },
       "original": {

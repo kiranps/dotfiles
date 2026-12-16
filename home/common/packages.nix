@@ -70,7 +70,7 @@
     qpdf # PDF transformation and inspection
     ripmime # Extract MIME mail attachments
     inotify-tools # Filesystem event monitoring
-    steam-run
+    #steam-run
     distrobox
     evtest
     bump-my-version
@@ -99,6 +99,7 @@
     wakeonlan
     sniffnet
     netdata
+    bubblewrap
 
     # =======================
     # Multimedia & Image
