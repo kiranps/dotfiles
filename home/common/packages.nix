@@ -31,6 +31,7 @@
     nautilus # GNOME file manager
     loupe # Image viewer
     scrcpy
+    appimage-run
 
     # =======================
     # Shell & Terminal
@@ -73,6 +74,7 @@
     distrobox
     evtest
     bump-my-version
+    just
 
     # =======================
     # Network & Web

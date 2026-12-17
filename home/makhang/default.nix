@@ -28,5 +28,6 @@
     ../common/android.nix
     ../common/starship.nix
     ../common/playwright.nix
+    ../common/desktop.nix
   ];
 }
