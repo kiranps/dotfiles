@@ -12,10 +12,6 @@
     ADB_MDNS_OPENSCREEN = "1";
     PATH =
       "$PATH:"
-      + "${config.home.homeDirectory}/Android/Sdk/emulator:"
-      + "${config.home.homeDirectory}/Android/Sdk/build-tools/bin:"
-      + "${config.home.homeDirectory}/Android/Sdk/platform-tools:"
-      + "${config.home.homeDirectory}/Android/Sdk/cmdline-tools/latest/bin:"
       + "${config.home.homeDirectory}/.cargo/bin:"
       + "${config.home.homeDirectory}/.local/share/pnpm:"
       + "${config.home.homeDirectory}/.bun/bin:";
