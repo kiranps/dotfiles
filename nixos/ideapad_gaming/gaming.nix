@@ -50,6 +50,6 @@
     vulkan-tools
     #dxvk
     #lutris
-    umu-launcher
+    #umu-launcher
   ];
 }

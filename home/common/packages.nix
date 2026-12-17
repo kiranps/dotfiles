@@ -31,7 +31,6 @@
     nautilus # GNOME file manager
     loupe # Image viewer
     scrcpy
-    digikam
 
     # =======================
     # Shell & Terminal

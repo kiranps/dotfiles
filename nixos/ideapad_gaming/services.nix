@@ -12,6 +12,7 @@
   systemd.services.samba-nmbd.enable = false;
   systemd.services.sambawinbindd = {enable = false;};
   services.pulseaudio.enable = false;
+  services.speechd.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
     enable = true;
@@ -71,11 +72,10 @@
     desktopControls.user = "makhang";
     openFirewall = true;
     commands = {
-      show_date = "date";
-      list_home = "ls -la ~";
+      uptime = "uptime";
       suspend = "systemctl suspend";
       shutdown = "shutdown -h now";
-      display_toggle = "${pkgs.sway-unwrapped}/bin/swaymsg -s \"\${SWAYSOCK:?Sway session socket is unavailable}\" 'output HDMI-A-1 power toggle'";
+      display_off_on = "${pkgs.wlopm}/bin/wlopm --toggle HDMI-A-1";
     };
   };
 }
