@@ -8,17 +8,17 @@
       plugins {
         compact-bar location="file:${pkgs.zellijPlugins.zjstatus}" {
           format_left "{tabs}"
-          format_right "{swap_layout} #[fg=#8a8a8a] {session} {mode}"
+          format_right "{swap_layout} #[fg=#d5c4a1] {session} {mode}"
           format_space "#[bg=#303030]"
 
-          mode_normal "#[fg=#8a8a8a,bg=#303030] {name} "
-          swap_layout_format "#[fg=#8a8a8a] {name} "
+          mode_normal "#[fg=#d5c4a1,bg=#303030] {name} "
+          swap_layout_format "#[fg=#d5c4a1] {name} "
           swap_layout_hide_if_empty "true"
 
           tab_zero_based_index "false"
-          tab_normal "#[fg=#262626,bg=#808080] {index}  #[fg=#8a8a8a,bg=#303030] {name} "
-          tab_active "#[fg=#262626,bg=#303030] {index}  #[fg=#262626,bg=#808080,bold] {name} "
-          tab_rename "#[fg=#262626,bg=#808080,bold] {index}  {name} "
+          tab_normal "#[fg=#282828,bg=#d5c4a1] {index} #[fg=#d5c4a1,bg=#504945] {name} "
+          tab_active "#[fg=#d5c4a1,bg=#303030] {index} #[fg=#282828,bg=#bdae93,bold] {name} "
+          tab_rename "#[fg=#282828,bg=#bdae93,bold] {index} {name} "
           tab_separator "#[bg=#303030] "
           tab_sync_indicator " <>"
           tab_fullscreen_indicator " []"
