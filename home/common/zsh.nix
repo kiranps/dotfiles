@@ -44,6 +44,15 @@
           fi
       }
       compdef _uv_run_mod uv
+
+      # Zellij tab name: basename of the pane's current directory
+      _zellij_tab_title() {
+        [[ -n "$ZELLIJ" ]] || return 0
+        print -Pn "\e]2;%1d\a"
+      }
+      autoload -Uz add-zsh-hook
+      add-zsh-hook precmd _zellij_tab_title
+      add-zsh-hook preexec _zellij_tab_title
     '';
   };
 }

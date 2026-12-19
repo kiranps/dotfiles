@@ -27,6 +27,7 @@
     ../common/gpg-agent.nix
     ../common/android.nix
     ../common/starship.nix
+    ../common/zellij.nix
     ../common/playwright.nix
     ../common/desktop.nix
   ];
