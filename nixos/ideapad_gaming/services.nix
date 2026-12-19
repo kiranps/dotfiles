@@ -9,6 +9,16 @@
     };
   };
 
+  programs.atop = {
+    enable = true;
+  };
+
+  environment.etc."default/atop".text = ''
+    LOGINTERVAL=15
+    LOGGENERATIONS=28
+    LOGOPTS="-R"
+  '';
+
   systemd.services.samba-nmbd.enable = false;
   systemd.services.sambawinbindd = {enable = false;};
   services.pulseaudio.enable = false;

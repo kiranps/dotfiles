@@ -30,8 +30,8 @@
     transmission_4-gtk # BitTorrent client
     nautilus # GNOME file manager
     loupe # Image viewer
-    scrcpy
-    appimage-run
+    scrcpy # Android screen mirroring/control
+    appimage-run # Run AppImage bundles
 
     # =======================
     # Shell & Terminal
@@ -43,44 +43,57 @@
     ripgrep # Fast text search (rg)
     tldr # Simplified man pages
     wl-clipboard # Clipboard utilities for Wayland
-    nushell
+    nushell # Structured-data shell
+    duf
+    delta
+    fastfetch
+    glow
+    zellij
 
     # =======================
     # CLI Utilities
     # =======================
     jq # JSON processor
     fx # Interactive JSON viewer
-    htop # Interactive process viewer
-    btop # Resource monitor (modern htop)
-    perf
-    ps_mem
-    samply
-    atop
-    sysstat
-    bottom # System monitor (btm)
-    gdu # Disk usage analyzer
-    dua # Interactive disk usage analyzer
-    psmisc # Process utilities (killall, fuser)
-    lsof # List open files
     file # Detect file types
+    tree # Directory tree viewer
+    just # Command runner
+    bump-my-version # Version bumping tool
+    inotify-tools # Filesystem event monitoring
+    distrobox # Containerized distro environments
+    evtest # Input device event viewer
+    lsof # List open files
+    psmisc # Process utilities (killall, fuser)
+    #steam-run # Run Steam binaries in a sandbox
+
+    # =======================
+    # Archives & Documents
+    # =======================
     zip # Create ZIP archives
     unzip # Extract ZIP archives
-    unar
+    unar # Archive extractor
     dtrx # Extract archives of many types
     qpdf # PDF transformation and inspection
     ripmime # Extract MIME mail attachments
-    inotify-tools # Filesystem event monitoring
-    #steam-run
-    distrobox
-    evtest
-    bump-my-version
-    just
+
+    # =======================
+    # System Monitoring & Performance
+    # =======================
+    htop # Interactive process viewer
+    btop # Resource monitor (modern htop)
+    bottom # System monitor (btm)
+    perf # Linux performance profiling
+    ps_mem # Per-process memory usage
+    samply # Sampling profiler
+    sysstat # System performance tools
+    gdu # Disk usage analyzer
+    dua # Interactive disk usage analyzer
 
     # =======================
     # Network & Web
     # =======================
     wget # Command-line file downloader
-    rclone
+    rclone # Cloud storage sync
     gh # GitHub CLI tool
     inetutils # Network utilities (ping, ifconfig, etc)
     net-tools # Legacy network utilities (netstat, route)
@@ -94,13 +107,11 @@
     mihomo # Clash-compatible proxy core
     tor # Anonymity network client
     packet # Network packet manipulation tool
-    nmap
-    iperf3
-    iw
-    wakeonlan
-    sniffnet
-    netdata
-    bubblewrap
+    nmap # Network scanner
+    iperf3 # Network throughput tester
+    iw # Wireless device configuration
+    wakeonlan # Wake-on-LAN sender
+    sniffnet # Network traffic monitor
 
     # =======================
     # Multimedia & Image
@@ -113,7 +124,6 @@
     jpeginfo # JPEG file information and integrity
     exiftool # Read/write EXIF metadata
     libexif # EXIF metadata library
-    libxml2 # XML processing library
 
     # =======================
     # Filesystems & Storage
@@ -121,13 +131,17 @@
     ntfs3g # NTFS filesystem driver
     exfatprogs # ExFAT filesystem utilities
     udisks2 # Disk management daemon
-    udev # Hardware device manager
     gvfs # Virtual filesystem for desktop apps
     android-file-transfer # MTP file transfer for Android
-    fontconfig # Font configuration and rendering
+
+    # =======================
+    # Hardware & System
+    # =======================
+    udev # Hardware device manager
     pciutils # PCI device utilities (lspci)
     usbutils # USB device utilities (lsusb)
     libva-utils # VA-API video acceleration tools
+    fontconfig # Font configuration and rendering
 
     # =======================
     # Databases
@@ -137,6 +151,7 @@
     #mongosh # MongoDB shell
     postgresql # PostgreSQL server and tools
     libpq # PostgreSQL client library
+    duckdb # In-process analytical database
     diesel-cli # ORM CLI for Rust databases
 
     # =======================
@@ -152,12 +167,16 @@
     pkg-config # Library discovery for builds
     #zig # Programming language and toolchain
     #bun # Fast JavaScript runtime and toolkit
-    biome # Fast JS/TS formatter and linter
-    llama-cpp # Local LLM inference (C/C++)
     #nodejs # JavaScript runtime
     #pnpm # Fast, disk-efficient Node package manager
     #yarn # Alternative Node package manager
-    terraform # Infrastructure as code
+    biome # Fast JS/TS formatter and linter
+    llama-cpp # Local LLM inference (C/C++)
+
+    # =======================
+    # Libraries
+    # =======================
+    libxml2 # XML processing library
 
     # =======================
     # Security & Keyring
@@ -166,6 +185,7 @@
     gnome-keyring # Secret storage and keyring daemon
     libsecret # Secret service API for keyring
     seahorse # GUI for managing GPG and SSH keys
+    bubblewrap # Sandboxing tool
 
     # =======================
     # Nix Tooling
@@ -174,7 +194,7 @@
     nix-search-cli # Command-line Nix package search
     nix-index # Index nixpkgs for nix-locate
     nixos-generators # Generate NixOS images (ISO, VM, cloud)
-    cachix
+    cachix # Nix binary cache service
 
     # =======================
     # Virtualization & Containers
@@ -192,8 +212,9 @@
     # Cloud & DevOps
     # =======================
     awscli2 # AWS command-line interface
-    google-cloud-sdk
-    firebase-tools
+    google-cloud-sdk # Google Cloud CLI
+    firebase-tools # Firebase CLI
+    terraform # Infrastructure as code
     rsync # Fast file synchronization
     mise # Multi-language version manager
     uv # Fast Python package and project manager
@@ -201,10 +222,10 @@
     # =======================
     # Unikraft & Specialized
     # =======================
-    # kraft # Unikraft build and runtime tool
+    #kraft # Unikraft build and runtime tool
     flintlock # Unikernel microVM lifecycle manager
     firectl # Firecracker CLI
-    # localPkgs.unikraft-cli # Local Unikraft CLI wrapper
+    #localPkgs.unikraft-cli # Local Unikraft CLI wrapper
     localPkgs.gogcli # Local Go-based CLI tool
   ];
 }

@@ -1,7 +1,6 @@
-{pkgs, ...}: {
-  #services = {
-  #kdeconnect = {
-  #enable = true;
-  #};
-  #};
+{
+  pkgs,
+  lib,
+  ...
+}: {
 }

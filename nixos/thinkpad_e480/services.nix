@@ -13,6 +13,12 @@
   services.devmon.enable = true;
   services.udisks2.enable = true;
   services.tailscale.enable = false;
+  programs.atop = {
+    enable = true;
+    atopService.enable = true;
+    atopacctService.enable = true;
+    atopRotateTimer.enable = true;
+  };
   #services.dbus.enable = true;
   #systemd.services.systemd-user-sessions = {
   #before = [ "resolvconf.service" ];
