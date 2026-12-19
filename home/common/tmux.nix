@@ -2,7 +2,7 @@
   programs.tmux = {
     enable = true;
     keyMode = "vi";
-    terminal = "screen-256color";
+    terminal = "tmux-256color";
 
     extraConfig = ''
       bind | split-window -h -c '#{pane_current_path}'

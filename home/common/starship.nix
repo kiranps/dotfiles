@@ -38,7 +38,7 @@
       directory = {
         truncation_length = 3;
         truncation_symbol = "…/";
-        truncate_to_repo = true;
+        truncate_to_repo = false;
         read_only = " 󰌾";
         format = "[ $path ]($style)[$read_only]($read_only_style)";
         style = "bold blue";
@@ -50,7 +50,6 @@
           Pictures = "󰋩";
           Videos = "󰕧";
           ".config" = "󱁿";
-          ".dotfiles" = "";
         };
       };
 
