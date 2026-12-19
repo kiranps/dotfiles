@@ -17,7 +17,7 @@
 
           tab_zero_based_index "false"
           tab_normal "#[fg=#282828,bg=#d5c4a1] {index} #[fg=#d5c4a1,bg=#504945] {name} "
-          tab_active "#[fg=#d5c4a1,bg=#303030] {index} #[fg=#282828,bg=#bdae93,bold] {name} "
+          tab_active "#[fg=#d5c4a1,bg=#504945] {index} #[fg=#282828,bg=#bdae93,bold] {name} "
           tab_rename "#[fg=#282828,bg=#bdae93,bold] {index} {name} "
           tab_separator "#[bg=#303030] "
           tab_sync_indicator " <>"
