@@ -1,4 +1,6 @@
 {pkgs, ...}: {
+  environment.sessionVariables.ADB_MDNS_OPENSCREEN = "1";
+
   environment.packages = with pkgs; [
     android-tools
 
