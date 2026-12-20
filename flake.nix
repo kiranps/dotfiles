@@ -5,8 +5,11 @@
     nixpkgs-droid.url = "github:NixOS/nixpkgs/nixos-25.11";
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
+    home-manager-droid.url = "github:nix-community/home-manager/release-25.11";
+    home-manager-droid.inputs.nixpkgs.follows = "nixpkgs-droid";
     nix-on-droid.url = "github:nix-community/nix-on-droid/release-24.05";
     nix-on-droid.inputs.nixpkgs.follows = "nixpkgs-droid";
+    nix-on-droid.inputs.home-manager.follows = "home-manager-droid";
     nixdeck.url = "github:kiranps/nixdeck";
     nixdeck.inputs.nixpkgs.follows = "nixpkgs";
   };

@@ -1,12 +1,9 @@
 {pkgs, ...}: {
   home.stateVersion = "24.05";
 
-  programs.zsh = {
-    enable = true;
-    initExtra = ''
-      eval "$(starship init zsh)"
-    '';
-  };
+  programs.zsh.enable = true;
+  programs.gpg.enable = false;
+  services.gpg-agent.enable = false;
 
   programs.starship.enable = true;
   programs.starship.settings = {
