@@ -6,8 +6,6 @@
 
   environment.etcBackupExtension = ".bak";
 
-  user.shell = "${pkgs.zsh}/bin/zsh";
-
   services.runit.enable = true;
 
   system.stateVersion = "24.05";
@@ -17,6 +15,7 @@
   '';
 
   imports = [
+    ./modules/zsh.nix
     ./modules/sshd.nix
     ./modules/runit.nix
   ];
