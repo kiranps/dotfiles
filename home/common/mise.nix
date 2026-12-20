@@ -8,7 +8,7 @@
       tools = {
         node = "lts";
         bun = "latest";
-        python = "latest";
+        python = "3.14";
         go = "latest";
         rust = "stable";
       };
