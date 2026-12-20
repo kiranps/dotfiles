@@ -47,7 +47,10 @@
 
   programs.zellij = {
     enable = true;
-    settings.theme = "catppuccin-mocha";
+    settings = {
+      theme = "catppuccin-mocha";
+      default_shell = "${pkgs.zsh}/bin/zsh";
+    };
   };
 
   programs.neovim = {
