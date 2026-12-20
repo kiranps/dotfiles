@@ -33,5 +33,6 @@
     ../common/desktop.nix
     ../common/bun.nix
     ../common/mise.nix
+    ../common/cargo.nix
   ];
 }

@@ -15,8 +15,8 @@ in {
     "$HOME/.bun/bin"
   ];
 
-  home.activation.installBunPackages = lib.hm.dag.entryAfter ["writeBoundary"] ''
-    run ${pkgs.bun}/bin/bun install -g ${
+  home.activation.installBunPackages = lib.hm.dag.entryAfter ["installMiseTools"] ''
+    run ${pkgs.mise}/bin/mise exec bun@latest -- bun install -g --silent ${
       lib.escapeShellArgs bunPackages
     }
   '';
