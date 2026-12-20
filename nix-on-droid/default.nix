@@ -14,6 +14,8 @@
     experimental-features = nix-command flakes
   '';
 
+  home-manager.config = ./home-manager.nix;
+
   imports = [
     ./modules/zsh.nix
     ./modules/sshd.nix

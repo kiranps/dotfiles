@@ -11,9 +11,6 @@
       q = "exit";
       tmux = "tmux -u";
       lsl = "eza --long --sort=mod --icons";
-      copy2clip = "wl-copy";
-      clipsend = "kdeconnect-cli -d $(kdeconnect-cli -a --id-only) --send-clipboard";
-      "studio.sh" = "android-studio";
     };
 
     initContent = ''
@@ -21,15 +18,11 @@
       eval "$(starship init zsh)"
       eval "$(mise activate zsh)"
 
-      export SSL_CERT_FILE=/etc/ssl/certs/ca-bundle.crt;
-
       ### use ssh key from gpg
       export GPG_TTY=$(tty)
       export SSH_AUTH_SOCK=$(gpgconf --list-dirs agent-ssh-socket)
       gpgconf --launch gpg-agent
       ###
-
-      export PATH=~/bin:$HOME/.npm-global/bin:$PATH
 
       if [ -f ~/.nix-profile/etc/profile.d/hm-session-vars.sh ]; then
         source ~/.nix-profile/etc/profile.d/hm-session-vars.sh
