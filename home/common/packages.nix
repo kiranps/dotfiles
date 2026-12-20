@@ -220,6 +220,5 @@
     flintlock # Unikernel microVM lifecycle manager
     firectl # Firecracker CLI
     #localPkgs.unikraft-cli # Local Unikraft CLI wrapper
-    localPkgs.gogcli # Local Go-based CLI tool
   ];
 }

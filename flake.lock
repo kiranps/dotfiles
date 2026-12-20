@@ -1,21 +1,5 @@
 {
   "nodes": {
-    "gogcli": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "./pkgs/gogcli",
-        "type": "path"
-      },
-      "original": {
-        "path": "./pkgs/gogcli",
-        "type": "path"
-      },
-      "parent": []
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -247,7 +231,6 @@
     },
     "root": {
       "inputs": {
-        "gogcli": "gogcli",
         "home-manager": "home-manager",
         "nix-on-droid": "nix-on-droid",
         "nixdeck": "nixdeck",
