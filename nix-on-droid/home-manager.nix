@@ -3,7 +3,7 @@
 
   programs.zsh = {
     enable = true;
-    initContent = ''
+    initExtra = ''
       eval "$(starship init zsh)"
     '';
   };
