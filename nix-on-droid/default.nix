@@ -6,6 +6,8 @@
 
   environment.etcBackupExtension = ".bak";
 
+  user.shell = "${pkgs.zsh}/bin/zsh";
+
   services.runit.enable = true;
 
   system.stateVersion = "24.05";
