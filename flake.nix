@@ -77,7 +77,7 @@
       };
     };
 
-    nixOnDroidConfigurations.default = nix-on-droid.lib.nixOnDroidConfiguration {
+    nixOnDroidConfigurations.nixondroid = nix-on-droid.lib.nixOnDroidConfiguration {
       pkgs = import nixpkgs-droid {
         system = "aarch64-linux";
         config.allowUnfree = true;
