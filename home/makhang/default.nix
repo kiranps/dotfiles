@@ -21,6 +21,7 @@
     ../common/fzf.nix
     ../common/git.nix
     ../common/neovim
+    ../common/helix.nix
     ../common/packages.nix
     ../common/tmux.nix
     ../common/feh.nix
