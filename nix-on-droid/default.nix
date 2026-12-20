@@ -38,8 +38,10 @@
 
   home-manager.config = ./home-manager.nix;
 
+  user.shell = "${pkgs.zsh}/bin/zsh";
+
   imports = [
-    ./modules/zsh.nix
+    ./modules/adb.nix
     ./modules/sshd.nix
     ./modules/runit.nix
   ];
