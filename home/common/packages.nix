@@ -165,11 +165,6 @@
     scons # Python-based build system
     lld # LLVM linker
     pkg-config # Library discovery for builds
-    #zig # Programming language and toolchain
-    #bun # Fast JavaScript runtime and toolkit
-    #nodejs # JavaScript runtime
-    #pnpm # Fast, disk-efficient Node package manager
-    #yarn # Alternative Node package manager
     biome # Fast JS/TS formatter and linter
     llama-cpp # Local LLM inference (C/C++)
 
@@ -216,7 +211,6 @@
     firebase-tools # Firebase CLI
     terraform # Infrastructure as code
     rsync # Fast file synchronization
-    mise # Multi-language version manager
     uv # Fast Python package and project manager
 
     # =======================

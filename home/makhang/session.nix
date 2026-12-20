@@ -19,7 +19,6 @@
       + "${config.home.homeDirectory}/.cargo/bin:"
       + "${config.home.homeDirectory}/bin:"
       + "${config.home.homeDirectory}/.local/share/pnpm:"
-      + "${config.home.homeDirectory}/.bun/bin:"
       + "${config.home.homeDirectory}/.local/share/mise/shims:";
   };
 }

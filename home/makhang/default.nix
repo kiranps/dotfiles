@@ -31,5 +31,7 @@
     ../common/zellij.nix
     ../common/playwright.nix
     ../common/desktop.nix
+    ../common/bun.nix
+    ../common/mise.nix
   ];
 }
