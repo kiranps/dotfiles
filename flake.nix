@@ -4,6 +4,8 @@
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-25.05";
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
+    nix-on-droid.url = "github:nix-community/nix-on-droid/release-24.05";
+    nix-on-droid.inputs.nixpkgs.follows = "nixpkgs";
     unikraft-cli.url = "path:./pkgs/unikraft-cli";
     unikraft-cli.inputs.nixpkgs.follows = "nixpkgs";
     gogcli.url = "path:./pkgs/gogcli";
@@ -19,6 +21,7 @@
     unikraft-cli,
     gogcli,
     nixdeck,
+    nix-on-droid,
     ...
   } @ inputs: let
     system = "x86_64-linux";
@@ -79,6 +82,14 @@
           ./home/makhang
         ];
       };
+    };
+
+    nixOnDroidConfigurations.default = nix-on-droid.lib.nixOnDroidConfiguration {
+      pkgs = import nixpkgs {
+        system = "aarch64-linux";
+        config.allowUnfree = true;
+      };
+      modules = [./nix-on-droid];
     };
   };
 }
