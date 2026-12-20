@@ -1,13 +1,5 @@
-{
-  description = "unikraft cli";
-
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-
-  outputs = { self, nixpkgs }:
-  let
-    system = "x86_64-linux";
-    pkgs = import nixpkgs { inherit system; };
-
+{pkgs}:
+let
     # nixpkgs bootstrap chain tops out at Go 1.22, so we cannot compile
     # Go 1.26 from source via overrideAttrs. Use the official prebuilt binary.
     go_1_26 = pkgs.go.overrideAttrs (old: {
@@ -32,8 +24,8 @@
         cp -r . $out/
       '';
     });
-  in {
-    packages.${system}.default = pkgs.buildGoModule.override { go = go_1_26; } {
+in
+    pkgs.buildGoModule.override { go = go_1_26; } {
       pname = "unikraft-cli";
       version = "latest";
 
@@ -45,6 +37,4 @@
       };
 
       vendorHash = "sha256-n8Z7oG6AS3IjoFnOmuRPEmPc/oNjA+BgmYVmkoytBmE=";
-    };
-  };
-}
+    }

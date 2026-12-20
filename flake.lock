@@ -235,8 +235,7 @@
         "nix-on-droid": "nix-on-droid",
         "nixdeck": "nixdeck",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-stable": "nixpkgs-stable",
-        "unikraft-cli": "unikraft-cli"
+        "nixpkgs-stable": "nixpkgs-stable"
       }
     },
     "scss-reset": {
@@ -254,22 +253,6 @@
         "repo": "scss-reset",
         "type": "github"
       }
-    },
-    "unikraft-cli": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "./pkgs/unikraft-cli",
-        "type": "path"
-      },
-      "original": {
-        "path": "./pkgs/unikraft-cli",
-        "type": "path"
-      },
-      "parent": []
     }
   },
   "root": "root",

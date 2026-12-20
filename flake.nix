@@ -6,8 +6,6 @@
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nix-on-droid.url = "github:nix-community/nix-on-droid/release-24.05";
     nix-on-droid.inputs.nixpkgs.follows = "nixpkgs";
-    unikraft-cli.url = "path:./pkgs/unikraft-cli";
-    unikraft-cli.inputs.nixpkgs.follows = "nixpkgs";
     nixdeck.url = "github:kiranps/nixdeck";
     nixdeck.inputs.nixpkgs.follows = "nixpkgs";
   };
@@ -16,7 +14,6 @@
     nixpkgs,
     nixpkgs-stable,
     home-manager,
-    unikraft-cli,
     nixdeck,
     nix-on-droid,
     ...
@@ -60,7 +57,7 @@
         inherit pkgs;
         extraSpecialArgs = {
           # Generic attrset of all local packages from pkgs/.
-          # Add new pkgs/ flakes as inputs above and list them here.
+          # Load local packages with pkgs.callPackage.
           localPkgs = {};
         };
         modules = [./home/kiran];
@@ -69,7 +66,7 @@
         inherit pkgs;
         extraSpecialArgs = {
           localPkgs = {
-            unikraft-cli = unikraft-cli.packages.${system}.default;
+            unikraft-cli = pkgs.callPackage ./pkgs/unikraft-cli {};
           };
         };
         modules = [
